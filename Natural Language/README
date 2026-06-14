@@ -1,0 +1,43 @@
+# Smart NLP Text Generator (AI-like System)
+
+---
+
+## 👨‍🎓 Intern Details
+
+- **Intern ID:** CITS3074
+- **Name:** Niveda.D
+- **Course:** 4 Weeks
+- **Domain:** Python Programming
+- **Project Name:**  Natural Language Generator
+
+---
+
+## 📌 Project Description
+This project is a rule-based Natural Language Generator that creates smart paragraphs based on user input topics. It simulates AI behavior by automatically deciding tone, length, and style of output.
+
+---
+
+## 🚀 Features
+
+- Topic Classification (Friendly / Formal / Neutral)
+- Automatic Tone Detection
+- Smart Length Decision (Short / Medium / Long)
+- Paragraph Generation
+- Randomized sentence variation
+
+---
+
+## ⚙️ How It Works
+
+1. User enters a topic
+2. System classifies topic
+3. System decides tone automatically
+4. System decides output length
+5. Generates final paragraph
+
+---
+
+## ▶️ How to Run
+
+```bash
+python nl_generator.py
